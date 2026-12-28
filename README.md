@@ -132,6 +132,16 @@ Every release is signed with the same developer key. You can check the APK befor
 - File checksums for each version are listed in its [release notes](https://github.com/abdullah-al-faahim/battery-saver-app/releases).
 </details>
 
+## Star History
+
+<a href="https://www.star-history.com/?repos=abdullah-al-faahim%2Fbattery-saver-app&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/battery-saver-app&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=abdullah-al-faahim/battery-saver-app&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=abdullah-al-faahim/battery-saver-app&type=date&legend=top-left" />
+ </picture>
+</a>
+
 ## Updates
 
 New versions appear on the [Releases](https://github.com/abdullah-al-faahim/battery-saver-app/releases) page. Click **Watch → Custom → Releases** to be notified. The download button above always gets the newest version, and it installs over the old one without losing your stop list.
